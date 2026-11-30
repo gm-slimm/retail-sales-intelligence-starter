@@ -80,6 +80,10 @@ The dashboard contains two analytical report pages:
 
 The dashboard includes interactive Year and Month slicers.
 
+## Dashboard Preview
+![Retail Sales Intelligence Dashboard]
+(screenshots/dashboard_overview.png)
+
 ## Business Recommendations
 
 - Strengthen customer retention through loyalty initiatives and targeted promotions.
