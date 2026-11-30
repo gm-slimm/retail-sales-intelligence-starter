@@ -80,6 +80,9 @@ The dashboard contains two analytical report pages:
 
 The dashboard includes interactive Year and Month slicers.
 
+<img width="889" height="580" alt="dashboard_overview" src="https://github.com/user-attachments/assets/5ea9ed7f-1e2f-4bf5-af3e-cca39580179e" />
+
+
 ## Dashboard Preview
 ![Retail Sales Intelligence Dashboard]
 (screenshots/dashboard_overview.png)
